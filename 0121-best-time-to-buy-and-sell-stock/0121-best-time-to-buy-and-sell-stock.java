@@ -1,15 +1,11 @@
 class Solution {
+    int low = Integer.MAX_VALUE;
+    int best=0;
     public int maxProfit(int[] prices) {
-        
-
-        int ans=0;
-        int min_elem=prices[0];
-        for(int i = 1; i < prices.length; i++){
-            min_elem = Math.min(min_elem, prices[i]);
-            int profit = prices[i] - min_elem;
-
-            ans = Math.max(ans, profit);
-        }
-        return ans;
+        for(int i=0; i<prices.length; i++){
+            best=Math.max(best, prices[i]-low);
+            low=Math.min(low, prices[i]);
+        }   
+        return best;
     }
 }

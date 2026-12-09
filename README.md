@@ -1,5 +1,15 @@
 A collection of LeetCode questions to ace the coding interview! - Created using [LeetHub v2](https://github.com/arunbhardwaj/LeetHub-2.0)
 <!---LeetCode Topics Start-->
+
+## 📊 Problem-Solving Statistics
+
+| Difficulty | Questions Solved |
+|:---|:---:|
+| 🟢 Easy | 5 |
+| 🟡 Medium | 4 |
+| 🔴 Hard | 1 |
+| **Total** | **10** |
+
 # LeetCode Topics
 ## Array
 |  |

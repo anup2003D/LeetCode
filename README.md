@@ -5,10 +5,10 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 
 | Difficulty | Questions Solved |
 |:---|:---:|
-| 🟢 Easy | 5 |
-| 🟡 Medium | 4 |
-| 🔴 Hard | 1 |
-| **Total** | **10** |
+| 🟢 Easy | 63 |
+| 🟡 Medium | 35 |
+| 🔴 Hard | 4 |
+| **Total** | **102** |
 
 # LeetCode Topics
 ## Array

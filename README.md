@@ -5,8 +5,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 
 | Difficulty | Questions Solved |
 |:---|:---:|
-| 🟢 Easy | 63 |
-| 🟡 Medium | 35 |
+| 🟢 Easy | 67 |
+| 🟡 Medium | 37 |
 | 🔴 Hard | 4 |
 | **Total** | **102** |
 

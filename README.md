@@ -8,7 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | 🟢 Easy | 67 |
 | 🟡 Medium | 43 |
 | 🔴 Hard | 4 |
-| **Total** | **102** |
+| **Total** | **114** |
 
 # LeetCode Topics
 ## Array

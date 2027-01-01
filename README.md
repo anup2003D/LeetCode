@@ -6,7 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | Difficulty | Questions Solved |
 |:---|:---:|
 | 🟢 Easy | 67 |
-| 🟡 Medium | 37 |
+| 🟡 Medium | 43 |
 | 🔴 Hard | 4 |
 | **Total** | **102** |
 
